@@ -1,0 +1,289 @@
+html {
+  height: 100%;
+  width: 100%;
+  background-image: url(Untitled2.png); 
+  -webkit-background-size: cover;
+  -moz-background-size: cover;
+  -o-background-size: cover;
+  background-size: cover;
+  color: white;
+  font-family: 'San Francisco', Helvetica, Arial, san-serif;
+}
+
+.parent {
+  border: 1px solid black;
+  margin: 1rem;
+  padding: 2rem 2rem;
+  text-align: center;
+}
+
+.blurredpanel {
+  width: 9cm;
+  height: 13cm;
+  /* border-radius: horziontal values / vertical values */
+  border-radius: 50px 50px / 20px 20px;
+  z-index: 1; /* set higher z-index value */
+  /* From https://css.glass */
+  background: rgba(255, 255, 255, 0.1);
+  border-radius: 16px;
+  box-shadow: 0 4px 30px rgba(0, 0, 0, 0.1);
+  backdrop-filter: blur(7.5px);
+  -webkit-backdrop-filter: blur(7.5px);
+  border: 1px solid rgba(255, 255, 255, 0.21);
+  justify-content: center;
+  display: inline-block;
+  text-align: center;
+}
+
+.blurredpanel2 {
+  width: 8cm;
+  height: 1cm;
+  /* border-radius: horziontal values / vertical values */
+  border-radius: 50px 50px / 20px 20px;
+  z-index: 1; /* set higher z-index value */
+  /* From https://css.glass */
+  background: rgba(255, 255, 255, 0.1);
+  border-radius: 16px;
+  box-shadow: 0 4px 30px rgba(0, 0, 0, 0.1);
+  backdrop-filter: blur(7.5px);
+  -webkit-backdrop-filter: blur(7.5px);
+  border: 1px solid rgba(255, 255, 255, 0.21);
+  color: white;
+  text-align: center;
+
+}
+
+.blurredpanel3 {
+  width: 9cm;
+  height: 13cm;
+  /* border-radius: horziontal values / vertical values */
+  border-radius: 50px 50px / 20px 20px;
+  z-index: 1; /* set higher z-index value */
+  /* From https://css.glass */
+  background: rgba(178, 0, 255, 0.1);;
+  border-radius: 16px;
+  box-shadow: 0 4px 30px rgba(0, 0, 0, 0.1);
+  backdrop-filter: blur(7.5px);
+  -webkit-backdrop-filter: blur(7.5px);
+  border: 1px solid rgba(255, 255, 255, 0.21);
+  justify-content: center;
+  display: inline-block;
+  text-align: center;
+}
+
+
+.button {
+  width: 8cm;
+  height: 1cm;
+  /* border-radius: horziontal values / vertical values */
+  border-radius: 50px 50px / 20px 20px;
+  z-index: 1; /* set higher z-index value */
+  /* From https://css.glass */
+  background: rgba(255, 255, 255, 0.1);
+  border-radius: 16px;
+  box-shadow: 0 4px 30px rgba(0, 0, 0, 0.1);
+  backdrop-filter: blur(7.5px);
+  -webkit-backdrop-filter: blur(7.5px);
+  border: 1px solid rgba(255, 255, 255, 0.21);
+  color: white;
+  transition-duration: 0.4s;
+}
+
+.button:hover {
+  background-color: #1DE783; /* Green */
+  color: white;
+}
+
+.button2 {
+  width: 8cm;
+  height: 1cm;
+  /* border-radius: horziontal values / vertical values */
+  border-radius: 50px 50px / 20px 20px;
+  z-index: 1; /* set higher z-index value */
+  /* From https://css.glass */
+  background: rgba(255, 255, 255, 0.1);
+  border-radius: 16px;
+  box-shadow: 0 4px 30px rgba(0, 0, 0, 0.1);
+  backdrop-filter: blur(7.5px);
+  -webkit-backdrop-filter: blur(7.5px);
+  border: 1px solid rgba(255, 255, 255, 0.21);
+  color: #B200FF;
+  transition-duration: 0.4s;
+  font-weight: bold;
+}
+
+.button2:hover {
+  background-color: #B200FF;
+  color: white;
+}
+
+.fix {
+  line-height: 0.5em
+}
+
+.blurredpanel4 {
+  /* border-radius: horziontal values / vertical values */
+  border-radius: 50px 50px / 20px 20px;
+  z-index: 1; /* set higher z-index value */
+  /* From https://css.glass */
+  background: rgba(255, 255, 255, 0.1);
+  border-radius: 60px; /*16px*/
+  box-shadow: 0 4px 30px rgba(0, 0, 0, 0.1);
+  backdrop-filter: blur(7.5px);
+  -webkit-backdrop-filter: blur(7.5px);
+  border: 1px solid rgba(255, 255, 255, 0.21);
+  color: white;
+
+}
+
+a {
+  text-decoration: none;
+}
+
+.blurredpanel5 {
+  width: 9cm;
+  height: 2cm;
+  /* border-radius: horziontal values / vertical values */
+  border-radius: 50px 50px / 20px 20px;
+  z-index: 1; /* set higher z-index value */
+  /* From https://css.glass */
+  background: rgba(255, 255, 255, 0.1);
+  border-radius: 60px; /*16px*/
+  box-shadow: 0 4px 30px rgba(0, 0, 0, 0.1);
+  backdrop-filter: blur(7.5px);
+  -webkit-backdrop-filter: blur(7.5px);
+  border: 1px solid rgba(255, 255, 255, 0.21);
+  color: white;
+  text-align: center;
+  justify-content: center;
+  margin: 0;
+  transition-duration: 0.4s;
+  display: inline-block;
+  }
+
+.blurredpanel5:hover {
+  background-color: #000c7c;
+  color: white;
+}
+
+
+.blurredpanel6 {
+  /* border-radius: horziontal values / vertical values */
+  border-radius: 50px 50px / 20px 20px;
+  z-index: 1; /* set higher z-index value */
+  /* From https://css.glass */
+  background: rgba(255, 255, 255, 0.1);
+  border-radius: 60px; /*16px*/
+  box-shadow: 0 4px 30px rgba(0, 0, 0, 0.1);
+  backdrop-filter: blur(7.5px);
+  -webkit-backdrop-filter: blur(7.5px);
+  border: 1px solid rgba(255, 255, 255, 0.21);
+  color: white;
+  vertical-align:middle; 
+  text-align:center;
+  justify-content: center;
+}
+
+.blurredpanel7 {
+  width: 9cm;
+  height: 2cm;
+  /* border-radius: horziontal values / vertical values */
+  border-radius: 50px 50px / 20px 20px;
+  z-index: 1; /* set higher z-index value */
+  /* From https://css.glass */
+  background: rgba(255, 255, 255, 0.1);
+  border-radius: 60px; /*16px*/
+  box-shadow: 0 4px 30px rgba(0, 0, 0, 0.1);
+  backdrop-filter: blur(7.5px);
+  -webkit-backdrop-filter: blur(7.5px);
+  border: 1px solid rgba(255, 255, 255, 0.21);
+  color: white;
+  text-align: center;
+  justify-content: center;
+  margin: 0;
+  transition-duration: 0.4s;
+  display: inline-block;
+  }
+
+.blurredpanel7:hover {
+  background-color: #FFFFFF;
+  color: white;
+}
+
+.blurredpanel8 {
+  width: 9cm;
+  height: 2cm;
+  /* border-radius: horziontal values / vertical values */
+  border-radius: 50px 50px / 20px 20px;
+  z-index: 1; /* set higher z-index value */
+  /* From https://css.glass */
+  background: rgba(255, 255, 255, 0.1);
+  border-radius: 60px; /*16px*/
+  box-shadow: 0 4px 30px rgba(0, 0, 0, 0.1);
+  backdrop-filter: blur(7.5px);
+  -webkit-backdrop-filter: blur(7.5px);
+  border: 1px solid rgba(255, 255, 255, 0.21);
+  color: white;
+  text-align: center;
+  justify-content: center;
+  margin: 0;
+  transition-duration: 0.4s;
+  display: inline-block;
+  }
+
+.blurredpanel8:hover {
+  background-color: #000000;
+  color: white;
+}
+
+.blurredpanel9 {
+  width: 9cm;
+  height: 2cm;
+  /* border-radius: horziontal values / vertical values */
+  border-radius: 50px 50px / 20px 20px;
+  z-index: 1; /* set higher z-index value */
+  /* From https://css.glass */
+  background: rgba(255, 255, 255, 0.1);
+  border-radius: 60px; /*16px*/
+  box-shadow: 0 4px 30px rgba(0, 0, 0, 0.1);
+  backdrop-filter: blur(7.5px);
+  -webkit-backdrop-filter: blur(7.5px);
+  border: 1px solid rgba(255, 255, 255, 0.21);
+  color: white;
+  text-align: center;
+  justify-content: center;
+  margin: 0;
+  transition-duration: 0.4s;
+  display: inline-block;
+  }
+
+.blurredpanel9:hover {
+  background-color: #001428;
+  color: white;
+}
+
+.blurredpanel10 {
+  width: 9cm;
+  height: 2cm;
+  /* border-radius: horziontal values / vertical values */
+  border-radius: 50px 50px / 20px 20px;
+  z-index: 1; /* set higher z-index value */
+  /* From https://css.glass */
+  background: rgba(255, 255, 255, 0.1);
+  border-radius: 60px; /*16px*/
+  box-shadow: 0 4px 30px rgba(0, 0, 0, 0.1);
+  backdrop-filter: blur(7.5px);
+  -webkit-backdrop-filter: blur(7.5px);
+  border: 1px solid rgba(255, 255, 255, 0.21);
+  color: white;
+  text-align: center;
+  justify-content: center;
+  margin: 0;
+  transition-duration: 0.4s;
+  display: inline-block;
+  }
+
+.blurredpanel10:hover {
+  background-color: #2A0541;
+  color: white;
+}

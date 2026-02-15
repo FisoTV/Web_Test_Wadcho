@@ -1,0 +1,165 @@
+html {
+  height: 100%;
+  width: 100%;
+  background-image: url(Untitled2.png); 
+  -webkit-background-size: cover;
+  -moz-background-size: cover;
+  -o-background-size: cover;
+  background-size: cover;
+  color: white;
+  font-family: 'San Francisco', Helvetica, Arial, san-serif;
+  display: flex;
+  justify-content: center;
+  text-align: center;
+}
+
+.parent {
+  border: 1px solid black;
+  margin: 1rem;
+  padding: 2rem 2rem;
+  text-align: center;
+}
+
+.blurredpanel {
+  width: 9cm;
+  height: 13cm;
+  /* border-radius: horziontal values / vertical values */
+  border-radius: 50px 50px / 20px 20px;
+  z-index: 1; /* set higher z-index value */
+  /* From https://css.glass */
+  background: rgba(255, 255, 255, 0.1);
+  border-radius: 16px;
+  box-shadow: 0 4px 30px rgba(0, 0, 0, 0.1);
+  backdrop-filter: blur(7.5px);
+  -webkit-backdrop-filter: blur(7.5px);
+  border: 1px solid rgba(255, 255, 255, 0.21);
+  justify-content: center;
+  display: inline-block;
+  text-align: center;
+}
+
+.blurredpanel2 {
+  width: 8cm;
+  height: 1cm;
+  /* border-radius: horziontal values / vertical values */
+  border-radius: 50px 50px / 20px 20px;
+  z-index: 1; /* set higher z-index value */
+  /* From https://css.glass */
+  background: rgba(255, 255, 255, 0.1);
+  border-radius: 16px;
+  box-shadow: 0 4px 30px rgba(0, 0, 0, 0.1);
+  backdrop-filter: blur(7.5px);
+  -webkit-backdrop-filter: blur(7.5px);
+  border: 1px solid rgba(255, 255, 255, 0.21);
+  color: white;
+  text-align: center;
+
+}
+
+.blurredpanel3 {
+  width: 9cm;
+  height: 13cm;
+  /* border-radius: horziontal values / vertical values */
+  border-radius: 50px 50px / 20px 20px;
+  z-index: 1; /* set higher z-index value */
+  /* From https://css.glass */
+  background: rgba(178, 0, 255, 0.1);;
+  border-radius: 16px;
+  box-shadow: 0 4px 30px rgba(0, 0, 0, 0.1);
+  backdrop-filter: blur(7.5px);
+  -webkit-backdrop-filter: blur(7.5px);
+  border: 1px solid rgba(255, 255, 255, 0.21);
+  justify-content: center;
+  display: inline-block;
+  text-align: center;
+}
+
+.blurredpanel4 {
+  width: 9cm;
+  height: 13cm;
+  /* border-radius: horziontal values / vertical values */
+  border-radius: 50px 50px / 20px 20px;
+  z-index: 1; /* set higher z-index value */
+  /* From https://css.glass */
+  background: rgba(0, 38, 255, 0.1);;
+  border-radius: 16px;
+  box-shadow: 0 4px 30px rgba(0, 0, 0, 0.1);
+  backdrop-filter: blur(7.5px);
+  -webkit-backdrop-filter: blur(7.5px);
+  border: 1px solid rgba(255, 255, 255, 0.21);
+  justify-content: center;
+  display: inline-block;
+  text-align: center;
+}
+
+
+.button {
+  width: 8cm;
+  height: 1cm;
+  /* border-radius: horziontal values / vertical values */
+  border-radius: 50px 50px / 20px 20px;
+  z-index: 1; /* set higher z-index value */
+  /* From https://css.glass */
+  background: rgba(255, 255, 255, 0.1);
+  border-radius: 60px;
+  box-shadow: 0 4px 30px rgba(0, 0, 0, 0.1);
+  backdrop-filter: blur(7.5px);
+  -webkit-backdrop-filter: blur(7.5px);
+  border: 1px solid rgba(255, 255, 255, 0.21);
+  color: white;
+  transition-duration: 0.4s;
+}
+
+.button:hover {
+  background-color: #1DE783; /* Green */
+  color: white;
+}
+
+.button2 {
+  width: 8cm;
+  height: 1cm;
+  /* border-radius: horziontal values / vertical values */
+  border-radius: 50px 50px / 20px 20px;
+  z-index: 1; /* set higher z-index value */
+  /* From https://css.glass */
+  background: rgba(255, 255, 255, 0.1);
+  border-radius: 60px;
+  box-shadow: 0 4px 30px rgba(0, 0, 0, 0.1);
+  backdrop-filter: blur(7.5px);
+  -webkit-backdrop-filter: blur(7.5px);
+  border: 1px solid rgba(255, 255, 255, 0.21);
+  color: #B200FF;
+  transition-duration: 0.4s;
+  font-weight: bold;
+}
+
+.button2:hover {
+  background-color: #B200FF;
+  color: white;
+}
+
+.button3 {
+  width: 8cm;
+  height: 1cm;
+  /* border-radius: horziontal values / vertical values */
+  border-radius: 50px 50px / 20px 20px;
+  z-index: 1; /* set higher z-index value */
+  /* From https://css.glass */
+  background: rgba(255, 255, 255, 0.1);
+  border-radius: 60px;
+  box-shadow: 0 4px 30px rgba(0, 0, 0, 0.1);
+  backdrop-filter: blur(7.5px);
+  -webkit-backdrop-filter: blur(7.5px);
+  border: 1px solid rgba(255, 255, 255, 0.21);
+  color: #0026FF;
+  transition-duration: 0.4s;
+  font-weight: bold;
+}
+
+.button3:hover {
+  background-color: #0026FF;
+  color: white;
+
+.fix {
+  line-height: 0.5em
+}
